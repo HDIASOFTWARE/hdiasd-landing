@@ -1,8 +1,8 @@
 {
-  "version": "1.2.9",
+  "version": "1.2.10",
   "fecha": "2026-12-08",
-  "notas": "Podcast 2D v1.2.9: Estudio 3D por defecto con personajes y flujo fluido estilo Noti-2D (2 o 3 hosts [P3] + fotos reales T-1/T-2), guion Noti-2D, audio Edge-TTS + aprieta sin ElevenLabs y verificador previo anti-relleno.",
+  "notas": "Podcast 2D v1.2.10: voz gratuita estilo Tony fija en P1 (Alonso es-LATAM), ritmo +0.5 mas rapido, cartel dinamico T-1/T-2 en TV, deduplicacion <=2 muletillas en todo el episodio y >=4-5 fotos por tema.",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "08e51906c7c1eb11c1caf222a122e5ca2e90fe3d79b20c28ccad014931d37ce1",
-  "tamano": 2774077
+  "sha256": "c845c05ad3ae769b3f77c1e8e8adcab3c6b7b77a664e172724cbf3110c11014c",
+  "tamano": 2775815
 }
