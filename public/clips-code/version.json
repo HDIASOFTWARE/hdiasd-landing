@@ -1,8 +1,8 @@
 {
-  "version": "1.2.2",
+  "version": "1.2.3",
   "fecha": "2026-12-08",
-  "notas": "Seguridad: sin claves dentro del código; licencias regalo pasan a ser licencias VIP verificadas online (con actualizaciones como todas).",
+  "notas": "Píldora de actualización en Estudio, detalle completo de versión en Ajustes, revisión automática cada 30 min por SSE, actualización sin licencia y espera segura si hay vídeos trabajando.",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "d19cbbb08053c2505304693f8e838f8c0662f1bb701e11f32dafbfdd39122a3b",
-  "tamano": 2722419
+  "sha256": "37e5896dd601b6552771ce8236c1bfcb3f361a618b0da9a1b1cf6d68a3a3bd25",
+  "tamano": 2725278
 }
