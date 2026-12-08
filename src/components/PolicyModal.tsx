@@ -57,6 +57,12 @@ export const PolicyModal: React.FC<PolicyModalProps> = ({
           datosClave: "Comprobantes de transferencia, referencias bancarias, montos y conciliación automática.",
           especial: "Procesamiento efímero en memoria volátil de alta seguridad: los comprobantes se analizan y se validan contra fraude sin retención no autorizada.",
         };
+      case "clips-code":
+        return {
+          ambito: "Creación de Videos Cortos con IA (Shorts, TikTok y Reels) para Windows",
+          datosClave: "Guiones, voces, vídeos generados, cuentas de usuario y licencias de activación.",
+          especial: "Todos los vídeos, claves y datos del usuario se guardan solo en su propio PC. Las actualizaciones automáticas nunca tocan esos datos.",
+        };
       default:
         return {
           ambito: "Software Empresarial & Aplicaciones Digitales",

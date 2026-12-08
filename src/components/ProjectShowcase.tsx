@@ -46,6 +46,8 @@ export interface ProjectItem {
   specs: { label: string; value: string }[];
   downloadUrl?: string;
   downloadLabel?: string;
+  /** Texto corto del boton de la tarjeta (por defecto "APK") */
+  shortLabel?: string;
   demoUrl?: string;
   liveUrl?: string;
 }
@@ -186,6 +188,29 @@ const PROJECTS: ProjectItem[] = [
     downloadUrl: "https://github.com/HDIASOFTWARE/hdiasd-landing/releases/download/v1.0.0/NauticOS.apk",
     downloadLabel: "DESCARGA APK",
     demoUrl: "#demo-nauticos",
+  },
+  {
+    id: "clips-code",
+    title: "Clips Code CC",
+    version: "v1.2.2 Windows",
+    category: "ai",
+    categoryLabel: "IA · App de Escritorio Windows",
+    badgeColor: "#a78bfa",
+    description: "Fabrica de Shorts con IA 24/7. Crea videos verticales para YouTube Shorts, TikTok y Reels con guion, voz, musica y subtitulos automaticos desde tu propio PC.",
+    features: [
+      "Videos verticales 1080x1920 con guion, voz en off, musica y subtitulos automaticos",
+      "Modulo Historias con selector de 10 motores de IA",
+      "Portable: descomprime y usa, sin instalar Python, FFmpeg ni Node",
+      "Licencias por cuenta y actualizaciones automaticas con un clic",
+    ],
+    specs: [
+      { label: "Plataforma", value: "Windows 10/11 (64-bit)" },
+      { label: "Formato", value: "Portable ZIP (~320 MB)" },
+      { label: "Licencia", value: "Codigo XXXX-XXXX-XXXX-XXXX" },
+    ],
+    downloadUrl: "https://github.com/HDIASOFTWARE/hdiasd-landing/releases/download/clips-code-portable/ClipsCodeCC-Portable.zip",
+    downloadLabel: "DESCARGA WINDOWS",
+    shortLabel: "WINDOWS",
   },
 ];
 
@@ -372,7 +397,7 @@ const ProjectCard: React.FC<CardProps> = ({ proj, onOpenFeatures }) => {
           </a>
         ) : proj.downloadUrl ? (
           <a href={proj.downloadUrl} target="_blank" rel="noopener noreferrer" download={isAPK} style={{ flex: 1, display: "flex", alignItems: "center", justifyContent: "center", gap: "5px", background: "linear-gradient(135deg,#00d2ff,#0070f3)", color: "#fff", fontWeight: 800, fontSize: "10.5px", padding: "9px 8px", borderRadius: "9px", textDecoration: "none", boxShadow: "0 2px 10px rgba(0,210,255,0.3)", textTransform: "uppercase" }}>
-            <Download size={11} /><span>APK</span>
+            <Download size={11} /><span>{proj.shortLabel ?? "APK"}</span>
           </a>
         ) : null}
 

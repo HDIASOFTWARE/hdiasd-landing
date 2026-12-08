@@ -156,6 +156,19 @@ const MOBILE_PROJECTS: MobileProject[] = [
     downloadLabel: "Ver Pagina",
     hasApk: false,
   },
+  {
+    id: "clips-code",
+    title: "Clips Code CC",
+    version: "v1.2.2 Windows",
+    categoryLabel: "IA · App Windows",
+    badgeColor: "#a78bfa",
+    icon: <Bot size={22} color="#a78bfa" />,
+    description: "Fabrica de Shorts con IA 24/7: videos verticales con guion, voz, musica y subtitulos automaticos desde tu PC.",
+    features: ["Shorts, TikTok y Reels 1080x1920", "Portable: sin instalar nada", "Actualizaciones automaticas"],
+    downloadUrl: "https://github.com/HDIASOFTWARE/hdiasd-landing/releases/download/clips-code-portable/ClipsCodeCC-Portable.zip",
+    downloadLabel: "Descargar para Windows",
+    hasApk: false,
+  },
 ];
 
 interface MobileService {
