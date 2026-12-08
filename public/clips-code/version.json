@@ -1,8 +1,8 @@
 {
-  "version": "1.2.6",
+  "version": "1.2.7",
   "fecha": "2026-12-08",
-  "notas": "Podcast Diario 8-10 min (, 16:9 YouTube, temas en tiempo real e invitado 3ra persona [P3]) y Noti-2D exclusivos para cuenta principal; voces Edge Neural gratis sin consumo de ElevenLabs.",
+  "notas": "Podcast 2D (8-10 min , 16:9 YouTube, temas en vivo e invitado 3ra persona [P3]) y Noti-2D exclusivos para cuenta principal.",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "2c07b06676613d5a4e2effbe16cc221304fdc13ec622e4b6a77a83e4e491c331",
-  "tamano": 2760771
+  "sha256": "61fc48e27fcf93468ba10bb9e89a0d17ac549839f82e101f2cd02fb9f4e230b7",
+  "tamano": 2760728
 }
