@@ -1,8 +1,8 @@
 {
-  "version": "1.2.10",
+  "version": "1.2.11",
   "fecha": "2026-12-08",
-  "notas": "Podcast 2D v1.2.10: voz gratuita estilo Tony fija en P1 (Alonso es-LATAM), ritmo +0.5 mas rapido, cartel dinamico T-1/T-2 en TV, deduplicacion <=2 muletillas en todo el episodio y >=4-5 fotos por tema.",
+  "notas": "Podcast 2D v1.2.11: boton directo Generar Video (2 Temas / 1 Tema) visible arriba debajo de las cajas T-1/T-2 y correccion de tildes/feeds en busqueda real para temas como la mansion vip 2.",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "c845c05ad3ae769b3f77c1e8e8adcab3c6b7b77a664e172724cbf3110c11014c",
-  "tamano": 2775815
+  "sha256": "b19ecbbf2c8b204ed10858dd2189e4cc5403cb889652147eef7eb7e213a52786",
+  "tamano": 2776155
 }
