@@ -1,8 +1,8 @@
 {
-  "version": "1.2.3",
+  "version": "1.2.4",
   "fecha": "2026-12-08",
-  "notas": "Píldora de actualización en Estudio, detalle completo de versión en Ajustes, revisión automática cada 30 min por SSE, actualización sin licencia y espera segura si hay vídeos trabajando.",
+  "notas": "Arranque 100% silencioso en segundo plano sin abrir ventana negra de Terminal/PowerShell (corrige conflicto Win32 CREATE_NO_WINDOW + DETACHED_PROCESS al iniciar Ollama y subprocesos).",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "37e5896dd601b6552771ce8236c1bfcb3f361a618b0da9a1b1cf6d68a3a3bd25",
-  "tamano": 2725278
+  "sha256": "8156cc96e4e980cbcb643f0136889d67b0c55f6fabe9f568762bc324c9ec8298",
+  "tamano": 2725440
 }
