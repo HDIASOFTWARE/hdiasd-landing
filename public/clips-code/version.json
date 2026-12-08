@@ -1,8 +1,8 @@
 {
-  "version": "1.2.5",
+  "version": "1.2.6",
   "fecha": "2026-12-08",
-  "notas": "Diagnóstico del PC ahora muestra todos los modelos de Ollama y destaca el recomendado según RAM, GPU VRAM y disco para evitar descargas equivocadas.",
+  "notas": "Podcast Diario 8-10 min (, 16:9 YouTube, temas en tiempo real e invitado 3ra persona [P3]) y Noti-2D exclusivos para cuenta principal; voces Edge Neural gratis sin consumo de ElevenLabs.",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "d1820748a140422f114072e1d9b94a33aa9186a0049a770d968759fe54495c62",
-  "tamano": 2728360
+  "sha256": "2c07b06676613d5a4e2effbe16cc221304fdc13ec622e4b6a77a83e4e491c331",
+  "tamano": 2760771
 }
