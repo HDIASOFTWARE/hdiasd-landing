@@ -1,8 +1,8 @@
 {
-  "version": "1.2.8",
+  "version": "1.2.9",
   "fecha": "2026-12-08",
-  "notas": "Podcast 2D v1.2.8: Selector 1 Tema vs 2 Temas (4-5 min c/u), verificador previo anti-relleno (8+ min reales), Cold Open de alta retencion y pantalla dinamica Ken Burns.",
+  "notas": "Podcast 2D v1.2.9: Estudio 3D por defecto con personajes y flujo fluido estilo Noti-2D (2 o 3 hosts [P3] + fotos reales T-1/T-2), guion Noti-2D, audio Edge-TTS + aprieta sin ElevenLabs y verificador previo anti-relleno.",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "00abe8a3f6455576e5c1903e644fb16ac476af515d5a594f68f1e7afc99496fc",
-  "tamano": 2764778
+  "sha256": "08e51906c7c1eb11c1caf222a122e5ca2e90fe3d79b20c28ccad014931d37ce1",
+  "tamano": 2774077
 }
