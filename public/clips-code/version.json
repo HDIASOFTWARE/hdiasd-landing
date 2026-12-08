@@ -1,8 +1,8 @@
 {
-  "version": "1.2.7",
+  "version": "1.2.8",
   "fecha": "2026-12-08",
-  "notas": "Podcast 2D (8-10 min , 16:9 YouTube, temas en vivo e invitado 3ra persona [P3]) y Noti-2D exclusivos para cuenta principal.",
+  "notas": "Podcast 2D v1.2.8: Selector 1 Tema vs 2 Temas (4-5 min c/u), verificador previo anti-relleno (8+ min reales), Cold Open de alta retencion y pantalla dinamica Ken Burns.",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "61fc48e27fcf93468ba10bb9e89a0d17ac549839f82e101f2cd02fb9f4e230b7",
-  "tamano": 2760728
+  "sha256": "00abe8a3f6455576e5c1903e644fb16ac476af515d5a594f68f1e7afc99496fc",
+  "tamano": 2764778
 }
