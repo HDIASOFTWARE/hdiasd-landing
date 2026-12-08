@@ -1,8 +1,8 @@
 {
-  "version": "1.2.4",
+  "version": "1.2.5",
   "fecha": "2026-12-08",
-  "notas": "Arranque 100% silencioso en segundo plano sin abrir ventana negra de Terminal/PowerShell (corrige conflicto Win32 CREATE_NO_WINDOW + DETACHED_PROCESS al iniciar Ollama y subprocesos).",
+  "notas": "Diagnóstico del PC ahora muestra todos los modelos de Ollama y destaca el recomendado según RAM, GPU VRAM y disco para evitar descargas equivocadas.",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "8156cc96e4e980cbcb643f0136889d67b0c55f6fabe9f568762bc324c9ec8298",
-  "tamano": 2725440
+  "sha256": "d1820748a140422f114072e1d9b94a33aa9186a0049a770d968759fe54495c62",
+  "tamano": 2728360
 }
