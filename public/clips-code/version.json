@@ -1,8 +1,8 @@
 {
-  "version": "1.2.1",
+  "version": "1.2.2",
   "fecha": "2026-12-08",
-  "notas": "Actualizaciones online vía Vercel con reinicio automático, publicador y generador de Portable en VIP, alta rápida de clientes, WhatsApp y sincronización Supabase.",
+  "notas": "Seguridad: sin claves dentro del código; licencias regalo pasan a ser licencias VIP verificadas online (con actualizaciones como todas).",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "938d9d58cfbb6d5e700e10f462f3f87de61cb7ac10d8b20d28816a0c89825c3d",
-  "tamano": 2720188
+  "sha256": "d19cbbb08053c2505304693f8e838f8c0662f1bb701e11f32dafbfdd39122a3b",
+  "tamano": 2722419
 }
