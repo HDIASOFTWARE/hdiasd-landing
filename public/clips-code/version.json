@@ -1,8 +1,8 @@
 {
-  "version": "1.2.16",
+  "version": "1.2.17",
   "fecha": "2026-12-09",
-  "notas": "Clips Code v1.2.16: nueva seccion nativa Reaccion con grabacion camara/mic en vivo, plantillas 9:16/16:9/1:1, marcos, zoom, subtitulos Whisper, musica, marca de agua, SEO/miniatura y barra superior actualizada (Ajustes en la esquina y Reaccion en el menu).",
+  "notas": "Clips Code v1.2.17: corrige carga instantanea de Reaccion (window.S exportado, enumeracion de camara no bloqueante y vista previa abierta sin congelamientos).",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "6ed1c5436834b0ef420bccdd4665902534d02eb61043e97b8c57a11df753bd85",
-  "tamano": 2847104
+  "sha256": "90eb7ae22fbebca50feb421be67c6afee66df3aa537f28136f79ad43411a7e5b",
+  "tamano": 2847255
 }
