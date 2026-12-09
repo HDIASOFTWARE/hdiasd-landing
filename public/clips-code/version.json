@@ -1,8 +1,8 @@
 {
-  "version": "1.2.11",
+  "version": "1.2.12",
   "fecha": "2026-12-08",
-  "notas": "Podcast 2D v1.2.11: boton directo Generar Video (2 Temas / 1 Tema) visible arriba debajo de las cajas T-1/T-2 y correccion de tildes/feeds en busqueda real para temas como la mansion vip 2.",
+  "notas": "Kit Viral Universal v1.2.12 (): 3 titulos alto CTR, gancho 2-4 palabras, descripcion, hashtags (9:16 vs 16:9), tags y Miniaturas HD con estilo fijo Noti-2D (noticiero), Podcast 2D (podcast) y Shorts/Historias.",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "b19ecbbf2c8b204ed10858dd2189e4cc5403cb889652147eef7eb7e213a52786",
-  "tamano": 2776155
+  "sha256": "74d921a8c12c375612d7dddb549a6c31aab29c7c112652a0c86b4f1137bbbc69",
+  "tamano": 2790634
 }
