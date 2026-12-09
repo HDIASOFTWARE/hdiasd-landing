@@ -1,8 +1,8 @@
 {
-  "version": "1.2.12",
-  "fecha": "2026-12-08",
-  "notas": "Kit Viral Universal v1.2.12 (): 3 titulos alto CTR, gancho 2-4 palabras, descripcion, hashtags (9:16 vs 16:9), tags y Miniaturas HD con estilo fijo Noti-2D (noticiero), Podcast 2D (podcast) y Shorts/Historias.",
+  "version": "1.2.13",
+  "fecha": "2026-12-09",
+  "notas": "Noti-2D y Podcast 2D v1.2.13: constructor ultrarrapido Noti-2D (24fps, 1 sola pasada sin snapshots lentos), franjas horarias exactas (madrugada=ayer, tarde=manana+tarde, noche=manana+tarde+noche), filtro anti-desmonetizacion YouTube/TikTok/Meta y apartado opcional de Promociones (logo + 3 ofertas + guion 12s).",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "74d921a8c12c375612d7dddb549a6c31aab29c7c112652a0c86b4f1137bbbc69",
-  "tamano": 2790634
+  "sha256": "584ad748ff8c6816bf68bac89beb71ec21e4a344895d8c61b3dc9275a4d5618a",
+  "tamano": 2811069
 }
