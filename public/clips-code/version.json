@@ -1,8 +1,8 @@
 {
-  "version": "1.2.15",
+  "version": "1.2.16",
   "fecha": "2026-12-09",
-  "notas": "Podcast 2D v1.2.15: motor de busqueda e investigacion estricta multi-fuente (Bing News + Google News + YouTube + cuerpo de nota) con filtro de contexto + tema exacto, cero relleno y bloqueo total de noticias ajenas o inventadas.",
+  "notas": "Clips Code v1.2.16: nueva seccion nativa Reaccion con grabacion camara/mic en vivo, plantillas 9:16/16:9/1:1, marcos, zoom, subtitulos Whisper, musica, marca de agua, SEO/miniatura y barra superior actualizada (Ajustes en la esquina y Reaccion en el menu).",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "3bb533bad8b4c90da6d98e62291fbc3a1705329ad7dd066720c29275cc2733f2",
-  "tamano": 2817927
+  "sha256": "6ed1c5436834b0ef420bccdd4665902534d02eb61043e97b8c57a11df753bd85",
+  "tamano": 2847104
 }
