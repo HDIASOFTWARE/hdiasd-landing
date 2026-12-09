@@ -1,8 +1,8 @@
 {
-  "version": "1.2.14",
+  "version": "1.2.15",
   "fecha": "2026-12-09",
-  "notas": "Podcast 2D v1.2.14: selector de 1-Tema hasta 5-Temas en 10 min sin relleno con fotos/titulares sincronizados por tema y anuncio de 12s justo a mitad del episodio, ademas de interfaz limpia conservando diagnostico RTX.",
+  "notas": "Podcast 2D v1.2.15: motor de busqueda e investigacion estricta multi-fuente (Bing News + Google News + YouTube + cuerpo de nota) con filtro de contexto + tema exacto, cero relleno y bloqueo total de noticias ajenas o inventadas.",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "d6078c5e2d64ff17ed124b04ed950e82cac9b49b526aefc500cf8c22380dbd01",
-  "tamano": 2813472
+  "sha256": "3bb533bad8b4c90da6d98e62291fbc3a1705329ad7dd066720c29275cc2733f2",
+  "tamano": 2817927
 }
