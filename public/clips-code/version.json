@@ -1,8 +1,8 @@
 {
-  "version": "1.2.23",
+  "version": "1.2.24",
   "fecha": "2026-12-10",
-  "notas": "Noti-2D y Reaccion v1.2.23: Buscar tema ultra rapido (<1s) con Google + Bing News, timeout de /api/idea ampliado a 180s sin errores falsos, y avatares realistas en vivo (Carlos, Sofia, Mateo, Valeria o foto propia) animados por tu voz a 1080p sin usar webcam.",
+  "notas": "Estabilidad y velocidad del Panel v1.2.24: eliminados bloqueos de 25s al abrir el detalle de un vídeo en marcha (cache persistente de sesiones, costes Vast.ai asíncronos, cola HTTP ampliada y timeout limpio de sockets Keep-Alive, reintento automático en UI y fix de regeneración SEO).",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "b6cde0a4c39dc90aed3f3db7b6b26573e5e8bc843d4f922a3aef0370fe56fc4a",
-  "tamano": 3401652
+  "sha256": "33eb2af1227e8177765f98537f8cf29c0937c94366e7665f45264cc11a161cf0",
+  "tamano": 3402576
 }
