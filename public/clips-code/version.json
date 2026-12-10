@@ -1,8 +1,8 @@
 {
-  "version": "1.2.25",
+  "version": "1.2.26",
   "fecha": "2026-12-10",
-  "notas": "Noti-2D y Estudio v1.2.25: botón Stop instantáneo al buscar/generar temas, cobertura profunda en periódicos salientes y redes sociales para todos los países (Diario Libre, El Día, Listín Diario, etc. en RD y equivalentes por país), filtro temático estricto sin mezclar noticias, testimonios reales [T1]/[T2] con voces distintas y tarjetas visuales reales de opinión de redes en pantalla TV.",
+  "notas": "Ideas y Buscar tema v1.2.26: eliminados timeouts de 180-500s y gasto oculto en Claude (prompt compacto, qwen2.5:7b con respaldo instantáneo qwen2.5:3b a , sin fallback silencioso a Claude si Ollama está activo), búsqueda nacional RD/LATAM de 1-3s en diarios reales sin mezclar noticias ajenas, y resolución directa de artículos para testimonios reales.",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "5a638df779b235fb24e78873104fe6dbbfd5b61fb7cd42f0f3d135b74615314f",
-  "tamano": 3409792
+  "sha256": "25e3a31ef163b34e6444313eff10957e43e50c375600502a201e37b2d89de56d",
+  "tamano": 3409585
 }
