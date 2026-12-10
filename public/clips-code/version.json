@@ -1,8 +1,8 @@
 {
-  "version": "1.2.20",
+  "version": "1.2.21",
   "fecha": "2026-12-10",
-  "notas": "Arranque instantáneo sin bloqueos v1.2.20: elimina esperas síncronas de CLIs en /api/inicio, añade reintentos automáticos y tiempo límite en el panel si el servidor está reiniciando tras actualizar, y mantiene todas las mejoras de Reacción v1.2.19 (12 diseños, edición/encaje libre de PNGs, 1080p, audio live, render rápido e IA).",
+  "notas": "Reacción v1.2.21: añade opciones claras para eliminar el video original, la toma de cámara, el MP4 exportado y eliminar cualquier borrador (incluso si es el último, creando uno limpio).",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "9b87a6dcece8512e324e0eeaf6a336417203bc61c5e18fb98f8c4ad24ec798a6",
-  "tamano": 2863925
+  "sha256": "683b07b7c1474739a3d9111c35cc6a9e2586178197f9aacb89e164f59361f932",
+  "tamano": 2864521
 }
