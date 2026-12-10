@@ -1,8 +1,8 @@
 {
-  "version": "1.2.19",
-  "fecha": "2026-12-09",
-  "notas": "Estudio Reacción Pro v1.2.19: 12 diseños completos + Exportar/Importar JSON, edición total de imágenes/marcos PNG (arrastrar, escalar libremente, encajar 100%/cámara/video y eliminar), grabación mínima a 1080p (10 Mbps), descargas rápidas yt-dlp 8 hilos, barra y medidor live «Sonido del video» + salida de audio, renderizado acelerado, «Tus reacciones» y sugerencias de ganchos/ideas/SEO con Ollama $0.",
+  "version": "1.2.20",
+  "fecha": "2026-12-10",
+  "notas": "Arranque instantáneo sin bloqueos v1.2.20: elimina esperas síncronas de CLIs en /api/inicio, añade reintentos automáticos y tiempo límite en el panel si el servidor está reiniciando tras actualizar, y mantiene todas las mejoras de Reacción v1.2.19 (12 diseños, edición/encaje libre de PNGs, 1080p, audio live, render rápido e IA).",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "a3038f7985d7141fdb76a2e0f47586cf76fd32d3792e6640035cacda198209f0",
-  "tamano": 2863542
+  "sha256": "9b87a6dcece8512e324e0eeaf6a336417203bc61c5e18fb98f8c4ad24ec798a6",
+  "tamano": 2863925
 }
