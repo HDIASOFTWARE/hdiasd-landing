@@ -1,8 +1,8 @@
 {
-  "version": "1.2.21",
+  "version": "1.2.22",
   "fecha": "2026-12-10",
-  "notas": "Reacción v1.2.21: añade opciones claras para eliminar el video original, la toma de cámara, el MP4 exportado y eliminar cualquier borrador (incluso si es el último, creando uno limpio).",
+  "notas": "Reacción v1.2.22: al eliminar el último borrador desaparece de verdad de «Tus reacciones (0)» sin volver a crear uno fantasma, dejando el estudio limpio hasta empezar una nueva reacción.",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "683b07b7c1474739a3d9111c35cc6a9e2586178197f9aacb89e164f59361f932",
-  "tamano": 2864521
+  "sha256": "030ff4ca06f0ad55b1a81e36a402f2223d2a7d025e9e830345d4a3d561edfef4",
+  "tamano": 2865222
 }
