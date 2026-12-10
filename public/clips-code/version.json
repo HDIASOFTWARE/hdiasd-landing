@@ -1,8 +1,8 @@
 {
-  "version": "1.2.24",
+  "version": "1.2.25",
   "fecha": "2026-12-10",
-  "notas": "Estabilidad y velocidad del Panel v1.2.24: eliminados bloqueos de 25s al abrir el detalle de un vídeo en marcha (cache persistente de sesiones, costes Vast.ai asíncronos, cola HTTP ampliada y timeout limpio de sockets Keep-Alive, reintento automático en UI y fix de regeneración SEO).",
+  "notas": "Noti-2D y Estudio v1.2.25: botón Stop instantáneo al buscar/generar temas, cobertura profunda en periódicos salientes y redes sociales para todos los países (Diario Libre, El Día, Listín Diario, etc. en RD y equivalentes por país), filtro temático estricto sin mezclar noticias, testimonios reales [T1]/[T2] con voces distintas y tarjetas visuales reales de opinión de redes en pantalla TV.",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "33eb2af1227e8177765f98537f8cf29c0937c94366e7665f45264cc11a161cf0",
-  "tamano": 3402576
+  "sha256": "5a638df779b235fb24e78873104fe6dbbfd5b61fb7cd42f0f3d135b74615314f",
+  "tamano": 3409792
 }
