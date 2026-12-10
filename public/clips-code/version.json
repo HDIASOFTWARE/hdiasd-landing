@@ -1,8 +1,8 @@
 {
-  "version": "1.2.26",
+  "version": "1.2.27",
   "fecha": "2026-12-10",
-  "notas": "Ideas y Buscar tema v1.2.26: eliminados timeouts de 180-500s y gasto oculto en Claude (prompt compacto, qwen2.5:7b con respaldo instantáneo qwen2.5:3b a , sin fallback silencioso a Claude si Ollama está activo), búsqueda nacional RD/LATAM de 1-3s en diarios reales sin mezclar noticias ajenas, y resolución directa de artículos para testimonios reales.",
+  "notas": "Noti-2D LATAM v1.2.27: ranking multi-medio por portadas y consenso real para toda Latinoamérica (incluyendo Argentina, Chile, Perú, Ecuador, México, Colombia, RD, PR y Centroamérica), filtro estricto anti-relleno y anti-notas rutinarias de tipo de cambio, detección VRAM instantánea sin esperas de 90-170s y limpieza de etiquetas en testimonios [T1]/[T2].",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "25e3a31ef163b34e6444313eff10957e43e50c375600502a201e37b2d89de56d",
-  "tamano": 3409585
+  "sha256": "aa62ce63971aa753aa5a06a5ed4143f1070498b14194733158fc3db892961bf0",
+  "tamano": 3411497
 }
