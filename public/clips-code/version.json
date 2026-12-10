@@ -1,8 +1,8 @@
 {
-  "version": "1.2.22",
+  "version": "1.2.23",
   "fecha": "2026-12-10",
-  "notas": "Reacción v1.2.22: al eliminar el último borrador desaparece de verdad de «Tus reacciones (0)» sin volver a crear uno fantasma, dejando el estudio limpio hasta empezar una nueva reacción.",
+  "notas": "Noti-2D y Reaccion v1.2.23: Buscar tema ultra rapido (<1s) con Google + Bing News, timeout de /api/idea ampliado a 180s sin errores falsos, y avatares realistas en vivo (Carlos, Sofia, Mateo, Valeria o foto propia) animados por tu voz a 1080p sin usar webcam.",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "030ff4ca06f0ad55b1a81e36a402f2223d2a7d025e9e830345d4a3d561edfef4",
-  "tamano": 2865222
+  "sha256": "b6cde0a4c39dc90aed3f3db7b6b26573e5e8bc843d4f922a3aef0370fe56fc4a",
+  "tamano": 3401652
 }
