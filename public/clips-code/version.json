@@ -1,8 +1,8 @@
 {
-  "version": "1.2.17",
+  "version": "1.2.18",
   "fecha": "2026-12-09",
-  "notas": "Clips Code v1.2.17: corrige carga instantanea de Reaccion (window.S exportado, enumeracion de camara no bloqueante y vista previa abierta sin congelamientos).",
+  "notas": "Clips Code v1.2.18: estudio Reaccion 1:1 de 4 zonas con paleta Clips Code, encendido automatico de camara al entrar, subida instantanea con progreso %, formatos 9:16/16:9/4:5/1:1, 10 paneles completos, Capas y Exportar/Descargar MP4.",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "90eb7ae22fbebca50feb421be67c6afee66df3aa537f28136f79ad43411a7e5b",
-  "tamano": 2847255
+  "sha256": "305daa3f96ea34ed8abf749838f2d96358ac8e349a1de635d4d5275b99a833b9",
+  "tamano": 2854094
 }
