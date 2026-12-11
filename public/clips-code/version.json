@@ -1,8 +1,8 @@
 {
-  "version": "1.2.29",
-  "fecha": "2026-12-10",
-  "notas": "Noti-2D: descargador automatico de fotos reales (periodicos, Bing/Google y redes) sin carteles de texto",
+  "version": "1.2.30",
+  "fecha": "2026-12-11",
+  "notas": "Noti-2D: subtitulos sincronizados 1:1 y testigo 3D hablando o foto real sin letras en pantalla",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "ae3a464b35833f7c7907a50443142e8e16a316b21dcccaf7c1aef5b431a3f4f5",
-  "tamano": 3422176
+  "sha256": "aa8e7800e2689871d2a9443ed7625d43da693e1e0547a9503caa1b3823b6018d",
+  "tamano": 3424554
 }
