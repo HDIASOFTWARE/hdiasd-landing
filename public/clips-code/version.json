@@ -1,8 +1,8 @@
 {
-  "version": "1.2.27",
+  "version": "1.2.28",
   "fecha": "2026-12-10",
-  "notas": "Noti-2D LATAM v1.2.27: ranking multi-medio por portadas y consenso real para toda Latinoamérica (incluyendo Argentina, Chile, Perú, Ecuador, México, Colombia, RD, PR y Centroamérica), filtro estricto anti-relleno y anti-notas rutinarias de tipo de cambio, detección VRAM instantánea sin esperas de 90-170s y limpieza de etiquetas en testimonios [T1]/[T2].",
+  "notas": "Noti-2D: 2 noticias garantizadas separadas (sin colapso a 1 noticia), deduplicación de suceso, inicio obligatorio [P1] y sin repeticiones",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "aa62ce63971aa753aa5a06a5ed4143f1070498b14194733158fc3db892961bf0",
-  "tamano": 3411497
+  "sha256": "7e05a94186b7108f9dcb650c9f681c4bccc3c3d85f0a3065fc3ed0d468a76377",
+  "tamano": 3414498
 }
