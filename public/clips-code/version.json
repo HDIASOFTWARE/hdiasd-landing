@@ -1,8 +1,8 @@
 {
-  "version": "1.2.28",
+  "version": "1.2.29",
   "fecha": "2026-12-10",
-  "notas": "Noti-2D: 2 noticias garantizadas separadas (sin colapso a 1 noticia), deduplicación de suceso, inicio obligatorio [P1] y sin repeticiones",
+  "notas": "Noti-2D: descargador automatico de fotos reales (periodicos, Bing/Google y redes) sin carteles de texto",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "7e05a94186b7108f9dcb650c9f681c4bccc3c3d85f0a3065fc3ed0d468a76377",
-  "tamano": 3414498
+  "sha256": "ae3a464b35833f7c7907a50443142e8e16a316b21dcccaf7c1aef5b431a3f4f5",
+  "tamano": 3422176
 }
