@@ -1,8 +1,8 @@
 {
-  "version": "1.2.34",
+  "version": "1.2.35",
   "fecha": "2026-12-11",
-  "notas": "Reinicio rápido tras actualizar: cierre limpio de SSE y puerto, token arranque en /api/sesion y arranque UI sin bloqueos",
+  "notas": "Reacción: proporción exacta SAR 1:1 en 9:16/16:9/4:5/1:1 (cero deformación) y atajo Espacio para pausar/reanudar vídeo al hablar",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "508b7f25dc120bbf78ccfd5217b21db2824c20a4cacb8bef31ea441212803fb8",
-  "tamano": 4879035
+  "sha256": "48906b34f25341aa0c8732c33fa22a70fb62f8e5dda855c6b4072e239d80c94a",
+  "tamano": 4879829
 }
