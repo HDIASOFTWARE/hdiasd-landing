@@ -1,8 +1,8 @@
 {
-  "version": "1.2.36",
+  "version": "1.2.37",
   "fecha": "2026-12-12",
-  "notas": "Hablan2 en 2D: logo escritorio compacto y nitido, cintillo sin cortes, logo circular al cierre sin zoom-in; Reaccion fluida en laptops y flechas de volumen/avance",
+  "notas": "Historias: nueva sección Replicar Canal por video (TikTok/Instagram, logos, tema propio, análisis fotogramas+audio, MEMORIA y lotes de 6 escenas hasta ~230s)",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "67710c7403645c99652924efa504be0191fb6730605c4ddd91ff88963f152ccb",
-  "tamano": 6332888
+  "sha256": "dcf7c396f502e5e7d2090523965666969f13372a14b76c35e6b6e3f66684dba7",
+  "tamano": 6361374
 }
