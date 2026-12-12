@@ -1,8 +1,8 @@
 {
-  "version": "1.2.35",
-  "fecha": "2026-12-11",
-  "notas": "Reacción: proporción exacta SAR 1:1 en 9:16/16:9/4:5/1:1 (cero deformación) y atajo Espacio para pausar/reanudar vídeo al hablar",
+  "version": "1.2.36",
+  "fecha": "2026-12-12",
+  "notas": "Hablan2 en 2D: logo escritorio compacto y nitido, cintillo sin cortes, logo circular al cierre sin zoom-in; Reaccion fluida en laptops y flechas de volumen/avance",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "48906b34f25341aa0c8732c33fa22a70fb62f8e5dda855c6b4072e239d80c94a",
-  "tamano": 4879829
+  "sha256": "67710c7403645c99652924efa504be0191fb6730605c4ddd91ff88963f152ccb",
+  "tamano": 6332888
 }
