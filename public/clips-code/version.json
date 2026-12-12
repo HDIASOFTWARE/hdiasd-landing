@@ -1,8 +1,8 @@
 {
-  "version": "1.2.38",
+  "version": "1.2.39",
   "fecha": "2026-12-12",
-  "notas": "Replicar Canal: corrige timeout en siguientes 6 escenas, añade orden final para unir cada lote de 6 en 1 solo video y caja Idea + Generar idea",
+  "notas": "Hablan2 en 2D: logo PNG nítido y compacto en mostrador real y TV, cero recortes de imágenes, foto real del orador/testigo en pantalla, cierre oficial Hablando en 2D y 7 portales de RD en Noticiero y Podcast",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "43d9cd40e6221eb12ca5de58b8efef652b3c87f54f049d9583869d060f2637d0",
-  "tamano": 6363960
+  "sha256": "a30753461a34362a6b5a34ab6896f971b20b01c6c87743a519ab0f5df31b940d",
+  "tamano": 6069700
 }
