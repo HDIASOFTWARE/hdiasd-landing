@@ -1,8 +1,8 @@
 {
-  "version": "1.2.37",
+  "version": "1.2.38",
   "fecha": "2026-12-12",
-  "notas": "Historias: nueva sección Replicar Canal por video (TikTok/Instagram, logos, tema propio, análisis fotogramas+audio, MEMORIA y lotes de 6 escenas hasta ~230s)",
+  "notas": "Replicar Canal: corrige timeout en siguientes 6 escenas, añade orden final para unir cada lote de 6 en 1 solo video y caja Idea + Generar idea",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "dcf7c396f502e5e7d2090523965666969f13372a14b76c35e6b6e3f66684dba7",
-  "tamano": 6361374
+  "sha256": "43d9cd40e6221eb12ca5de58b8efef652b3c87f54f049d9583869d060f2637d0",
+  "tamano": 6363960
 }
