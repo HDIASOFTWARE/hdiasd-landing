@@ -1,8 +1,8 @@
 {
-  "version": "1.2.31",
+  "version": "1.2.32",
   "fecha": "2026-12-11",
-  "notas": "Hablan2 en 2D: nuevo branding completo, logo transparente en mostrador, cierre hablado y zoom-in final",
+  "notas": "Reacción: elimina error de conexión al finalizar, exportación automática y descarga MP4 mínimo 1080p",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "1206bd303be43fdd4db55dcddbe6ca54fa835cf053fe5cbf08b73f918769104e",
-  "tamano": 4875309
+  "sha256": "054d5a66dde8bb853b0f37cb3768d7d37346f6f7e6fdbf152110d895ebc26e06",
+  "tamano": 4878283
 }
