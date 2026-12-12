@@ -1,8 +1,8 @@
 {
-  "version": "1.2.33",
+  "version": "1.2.34",
   "fecha": "2026-12-11",
-  "notas": "UI limpia: elimina botón duplicado de actualización arriba y amplía timeout/recuperación al actualizar desde Estudio",
+  "notas": "Reinicio rápido tras actualizar: cierre limpio de SSE y puerto, token arranque en /api/sesion y arranque UI sin bloqueos",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "7616dd97733770fc1f929434c338be7adc5011f61aeb7430c4d2133e9b9ea4c9",
-  "tamano": 4878376
+  "sha256": "508b7f25dc120bbf78ccfd5217b21db2824c20a4cacb8bef31ea441212803fb8",
+  "tamano": 4879035
 }
