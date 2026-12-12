@@ -1,8 +1,8 @@
 {
-  "version": "1.2.32",
+  "version": "1.2.33",
   "fecha": "2026-12-11",
-  "notas": "Reacción: elimina error de conexión al finalizar, exportación automática y descarga MP4 mínimo 1080p",
+  "notas": "UI limpia: elimina botón duplicado de actualización arriba y amplía timeout/recuperación al actualizar desde Estudio",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "054d5a66dde8bb853b0f37cb3768d7d37346f6f7e6fdbf152110d895ebc26e06",
-  "tamano": 4878283
+  "sha256": "7616dd97733770fc1f929434c338be7adc5011f61aeb7430c4d2133e9b9ea4c9",
+  "tamano": 4878376
 }
