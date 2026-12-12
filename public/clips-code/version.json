@@ -1,8 +1,8 @@
 {
-  "version": "1.2.39",
+  "version": "1.2.40",
   "fecha": "2026-12-12",
-  "notas": "Hablan2 en 2D: logo PNG nítido y compacto en mostrador real y TV, cero recortes de imágenes, foto real del orador/testigo en pantalla, cierre oficial Hablando en 2D y 7 portales de RD en Noticiero y Podcast",
+  "notas": "Estudio / Hablan2 en 2D: deduplicación real por URL y palabras clave del suceso en noticias de RD y LATAM para que Generar idea nunca repita la misma noticia",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "a30753461a34362a6b5a34ab6896f971b20b01c6c87743a519ab0f5df31b940d",
-  "tamano": 6069700
+  "sha256": "936945c4ea22e361c6c05c01ba9526bc5ea7f330af78afbdef41dfc12e5ec408",
+  "tamano": 6070449
 }
