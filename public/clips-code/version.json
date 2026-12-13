@@ -1,8 +1,8 @@
 {
-  "version": "1.2.42",
+  "version": "1.2.43",
   "fecha": "2026-12-13",
-  "notas": "Nueva sección universal 📺 Canales ( Gratis): guarda canales propios y de referencia (ordenados por más vistas), propón 10 ideas con Ollama local, respeta tu guion palabra por palabra o investiga títulos, replica miniaturas con tus palabras (16:9 y 9:16) y monta el MP4 con voz Edge TTS, Ken Burns y subtítulos.",
+  "notas": "Mejora en subida de Skills (.skill/.zip grandes hasta 80 MB vía stream, soporte para .skill anidado con extra-sounds dentro de .zip y aviso si se elige un .zip en Imágenes de muestra) + Skill Roblox Animaciones instalada.",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "3abe36da2134cad701be27f4850c1588dde53d2d60a0436e70eb28e53b251ed8",
-  "tamano": 6108887
+  "sha256": "0527c651ced19c48ddf0cc0278217b7848eb834b0fd50d94d995f7c9e45df587",
+  "tamano": 27369682
 }
