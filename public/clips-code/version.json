@@ -1,8 +1,8 @@
 {
-  "version": "1.2.40",
+  "version": "1.2.41",
   "fecha": "2026-12-12",
-  "notas": "Estudio / Hablan2 en 2D: deduplicación real por URL y palabras clave del suceso en noticias de RD y LATAM para que Generar idea nunca repita la misma noticia",
+  "notas": "Búsqueda en tiempo real multi-país LATAM/España mejorada para Podcast 2D: detección automática de país y reality exacto (sin notas inmobiliarias ni relleno) + lectura profunda de artículos.",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "936945c4ea22e361c6c05c01ba9526bc5ea7f330af78afbdef41dfc12e5ec408",
-  "tamano": 6070449
+  "sha256": "2115a8b461d73e5c8b6a80e4ef7dc4a9268f68cd1cf60de01e2a45217d3a65fe",
+  "tamano": 6073571
 }
