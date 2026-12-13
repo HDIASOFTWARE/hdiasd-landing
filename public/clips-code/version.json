@@ -1,8 +1,8 @@
 {
-  "version": "1.2.43",
+  "version": "1.2.44",
   "fecha": "2026-12-13",
-  "notas": "Mejora en subida de Skills (.skill/.zip grandes hasta 80 MB vía stream, soporte para .skill anidado con extra-sounds dentro de .zip y aviso si se elige un .zip en Imágenes de muestra) + Skill Roblox Animaciones instalada.",
+  "notas": "Canales mantiene la barra superior + botón Volver a Estudio, barra superior compactada para que Ajustes nunca se corte a la derecha, y pantalla inicial con logo CC + Loading...",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "0527c651ced19c48ddf0cc0278217b7848eb834b0fd50d94d995f7c9e45df587",
-  "tamano": 27369682
+  "sha256": "622cad199b86448784ddd8cfb03be62c1b77b13cde9f7fd6227936e229944d79",
+  "tamano": 27370076
 }
