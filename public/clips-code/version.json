@@ -1,8 +1,8 @@
 {
-  "version": "1.2.41",
-  "fecha": "2026-12-12",
-  "notas": "Búsqueda en tiempo real multi-país LATAM/España mejorada para Podcast 2D: detección automática de país y reality exacto (sin notas inmobiliarias ni relleno) + lectura profunda de artículos.",
+  "version": "1.2.42",
+  "fecha": "2026-12-13",
+  "notas": "Nueva sección universal 📺 Canales ( Gratis): guarda canales propios y de referencia (ordenados por más vistas), propón 10 ideas con Ollama local, respeta tu guion palabra por palabra o investiga títulos, replica miniaturas con tus palabras (16:9 y 9:16) y monta el MP4 con voz Edge TTS, Ken Burns y subtítulos.",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "2115a8b461d73e5c8b6a80e4ef7dc4a9268f68cd1cf60de01e2a45217d3a65fe",
-  "tamano": 6073571
+  "sha256": "3abe36da2134cad701be27f4850c1588dde53d2d60a0436e70eb28e53b251ed8",
+  "tamano": 6108887
 }
