@@ -1,8 +1,8 @@
 {
-  "version": "1.2.46",
-  "fecha": "2026-12-17",
+  "version": "1.2.47",
+  "fecha": "2026-12-18",
   "notas": "Mejoras internas y correcciones",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "ad7b2d77c8d85e15a5235b155c7d1a8faa83aa39f5859d387ddae460f7b5c915",
-  "tamano": 6158893
+  "sha256": "447a7987bccac9cc0301d92ea81122e041bd364dec27d3330527c42d83f48628",
+  "tamano": 6167316
 }
