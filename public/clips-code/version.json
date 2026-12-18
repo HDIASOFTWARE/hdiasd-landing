@@ -1,8 +1,8 @@
 {
-  "version": "1.2.45",
-  "fecha": "2026-12-13",
-  "notas": "Corregido Failed to fetch al subir archivos grandes (.zip/.skill en Skills y escenas/miniaturas en Canales) enviando X-Nocturno: 1 y drenando el stream en servidor.",
+  "version": "1.2.46",
+  "fecha": "2026-12-17",
+  "notas": "Mejoras internas y correcciones",
   "zip_url": "https://hdiasd-landing.vercel.app/clips-code/clips-code-update.zip",
-  "sha256": "c9e1ab087e60dc8ced01200c95093503d87f7449f81f22351ecfadf379257b60",
-  "tamano": 27370093
+  "sha256": "ad7b2d77c8d85e15a5235b155c7d1a8faa83aa39f5859d387ddae460f7b5c915",
+  "tamano": 6158893
 }
